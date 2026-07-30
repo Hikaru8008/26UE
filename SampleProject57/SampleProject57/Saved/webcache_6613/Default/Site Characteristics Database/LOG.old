@@ -1,8 +1,9 @@
-2026/07/30-09:49:55.119 55e8 Log #22: 1 ops saved to Table #23 OK
-2026/07/30-09:49:55.134 55e8 Archiving C:\Users\ktc\Documents\26UE\SampleProject57\SampleProject57\Saved\webcache_6613\Default\Site Characteristics Database/000022.log: OK
-2026/07/30-09:49:55.135 55e8 Table #16: 2 entries OK
-2026/07/30-09:49:55.135 55e8 Table #17: 1 entries OK
-2026/07/30-09:49:55.135 55e8 Table #20: 1 entries OK
-2026/07/30-09:49:55.135 55e8 Table #23: 1 entries OK
-2026/07/30-09:49:55.137 55e8 Archiving C:\Users\ktc\Documents\26UE\SampleProject57\SampleProject57\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
-2026/07/30-09:49:55.147 55e8 **** Repaired leveldb C:\Users\ktc\Documents\26UE\SampleProject57\SampleProject57\Saved\webcache_6613\Default\Site Characteristics Database; recovered 4 files; 677 bytes. Some data may have been lost. ****
+2026/07/30-09:49:55.157 55e8 Reusing MANIFEST C:\Users\ktc\Documents\26UE\SampleProject57\SampleProject57\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
+2026/07/30-09:49:55.159 55e8 Compacting 4@0 + 0@1 files
+2026/07/30-09:49:55.164 55e8 Generated table #26@0: 2 keys, 191 bytes
+2026/07/30-09:49:55.164 55e8 Compacted 4@0 + 0@1 files => 191 bytes
+2026/07/30-09:49:55.165 55e8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/07/30-09:49:55.165 55e8 Delete type=2 #16
+2026/07/30-09:49:55.165 55e8 Delete type=2 #17
+2026/07/30-09:49:55.165 55e8 Delete type=2 #20
+2026/07/30-09:49:55.165 55e8 Delete type=2 #23
